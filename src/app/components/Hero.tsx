@@ -55,7 +55,7 @@ export const Hero = () => {
             <ImageWithFallback
               src={riyasonerImage}
               alt="Riya Soner"
-              className="w-full h-full object-cover object-[center_20%]"
+              className="w-full h-full object-cover object-[center_-1%]"
             />
           </div>
           <div className="absolute -bottom-6 -left-6 p-6 bg-zinc-900 border border-zinc-800 rounded-xl shadow-2xl">
