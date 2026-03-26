@@ -26,12 +26,12 @@ export const About = () => {
 
             <p>
               I also have hands-on experience with deployment workflows and infrastructure, working with
-              <span className="text-zinc-100 font-medium"> AWS, Docker, and CI/CD pipelines</span>
+              <span className="text-zinc-100 font-medium"> AWS, Docker, and CI/CD pipelines </span>
               to ensure applications are reliable, scalable, and production-ready.
             </p>
 
             <p>
-              I have experience working in both <span className="text-zinc-100 font-medium">remote (WFH)</span>
+              I have experience working in both <span className="text-zinc-100 font-medium">remote (WFH) </span>
               and <span className="text-zinc-100 font-medium">on-site environments</span>,
               collaborating effectively within teams and adapting to different development workflows.
             </p>
